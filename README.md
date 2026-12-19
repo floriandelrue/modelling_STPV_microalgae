@@ -4,4 +4,4 @@ Datasets and Python code for the paper entitled "Modelling Auxenochlorella proto
 In "main", the datasets and Python code are ordered based on the sections of the paper.
 In "Supplementary Material", one Python code with all graphs and the datasets are enclosed.
 
-For any questions, please contact me at florian.delrue@cea.fr
+For any questions, please contact me at XXX (review process)
